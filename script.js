@@ -302,7 +302,10 @@ function toggleFavorite() {
 }
 
 function loadTracks() {
-  return fetch("tracks.json")
+  // Force the browser to always fetch the latest tracks.json (avoid stale cache)
+  const url = `tracks.json?ts=${Date.now()}`;
+
+  return fetch(url, { cache: "no-store" })
     .then((res) => {
       if (!res.ok) throw new Error("Failed to load tracks.json");
       return res.json();

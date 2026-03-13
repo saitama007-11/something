@@ -1,14 +1,968 @@
 [
   {
-    "id": "sample-1",
-    "title": "Sample Track 1",
-    "artist": "Artist Name",
-    "src": "audio/sample-1.mp3"
+    "id": "aquagen-hard-to-say-im-sorry",
+    "title": "AQUAGEN - Hard To Say I'm Sorry",
+    "artist": "",
+    "src": "audio/AQUAGEN - Hard To Say I'm Sorry.mp3"
   },
   {
-    "id": "sample-2",
-    "title": "Sample Track 2",
-    "artist": "Artist Name",
-    "src": "audio/sample-2.mp3"
+    "id": "akon-beautiful-ft-colby-odonis-kardinal-offishall",
+    "title": "Akon - Beautiful ft. Colby O'Donis, Kardinal Offishall",
+    "artist": "",
+    "src": "audio/Akon - Beautiful ft. Colby O'Donis, Kardinal Offishall.mp3"
+  },
+  {
+    "id": "all-black-sukhe-raftaar",
+    "title": "All Black - Sukhe Raftaar",
+    "artist": "",
+    "src": "audio/All Black - Sukhe Raftaar.mp3"
+  },
+  {
+    "id": "avril-lavignegirlfriendusrc10700019",
+    "title": "Avril Lavigne_Girlfriend_USRC10700019",
+    "artist": "",
+    "src": "audio/Avril Lavigne_Girlfriend_USRC10700019.mp3"
+  },
+  {
+    "id": "big-mountain-baby-i-love-your-way",
+    "title": "BIG MOUNTAIN - Baby, I Love Your Way",
+    "artist": "",
+    "src": "audio/BIG MOUNTAIN - Baby, I Love Your Way.mp3"
+  },
+  {
+    "id": "bill-medley-time-of-my-life",
+    "title": "BILL MEDLEY - Time Of My Life",
+    "artist": "",
+    "src": "audio/BILL MEDLEY - Time Of My Life.mp3"
+  },
+  {
+    "id": "bruce-springsteen-born-in-the-usa",
+    "title": "BRUCE SPRINGSTEEN - Born in the USA",
+    "artist": "",
+    "src": "audio/BRUCE SPRINGSTEEN - Born in the USA.mp3"
+  },
+  {
+    "id": "bryan-adams-every-thig-i-do-i-would-do-it-for-you",
+    "title": "BRYAN ADAMS - Every Thig I Do (I Would Do It For You)",
+    "artist": "",
+    "src": "audio/BRYAN ADAMS - Every Thig I Do (I Would Do It For You).MP3"
+  },
+  {
+    "id": "bus-stop-feat-carl-douglas-kung-fu-fighting",
+    "title": "BUS STOP feat. CARL DOUGLAS - Kung Fu Fighting",
+    "artist": "",
+    "src": "audio/BUS STOP feat. CARL DOUGLAS - Kung Fu Fighting.mp3"
+  },
+  {
+    "id": "bill-medley-jennifer-warnesive-had-the-time-of-my-lifeusrc10300895",
+    "title": "Bill Medley _ Jennifer Warnes_(I_ve Had) The Time of My Life_USRC10300895",
+    "artist": "",
+    "src": "audio/Bill Medley _ Jennifer Warnes_(I_ve Had) The Time of My Life_USRC10300895.mp3"
+  },
+  {
+    "id": "boney-mdaddy-cooldec737600002",
+    "title": "Boney M._Daddy Cool_DEC737600002",
+    "artist": "",
+    "src": "audio/Boney M._Daddy Cool_DEC737600002.mp3"
+  },
+  {
+    "id": "boney-mrasputin-7-versionded167800002",
+    "title": "Boney M._Rasputin (7 Version)_DED167800002",
+    "artist": "",
+    "src": "audio/Boney M._Rasputin (7 Version)_DED167800002.mp3"
+  },
+  {
+    "id": "boney-mrivers-of-babylonded167800003",
+    "title": "Boney M._Rivers Of Babylon_DED167800003",
+    "artist": "",
+    "src": "audio/Boney M._Rivers Of Babylon_DED167800003.mp3"
+  },
+  {
+    "id": "boney-mtake-the-heat-off-meded167600002",
+    "title": "Boney M._Take The Heat Off Me_DED167600002",
+    "artist": "",
+    "src": "audio/Boney M._Take The Heat Off Me_DED167600002.mp3"
+  },
+  {
+    "id": "bruce-springsteenhungry-heartussm18000682",
+    "title": "Bruce Springsteen_Hungry Heart_USSM18000682",
+    "artist": "",
+    "src": "audio/Bruce Springsteen_Hungry Heart_USSM18000682.mp3"
+  },
+  {
+    "id": "bruce-springsteensecret-gardenussm19500017",
+    "title": "Bruce Springsteen_Secret Garden_USSM19500017",
+    "artist": "",
+    "src": "audio/Bruce Springsteen_Secret Garden_USSM19500017.mp3"
+  },
+  {
+    "id": "c-c-music-factorygonna-make-you-sweat-everybody-dance-nowussm19000533",
+    "title": "C _ C Music Factory_Gonna Make You Sweat (Everybody Dance Now)_USSM19000533",
+    "artist": "",
+    "src": "audio/C _ C Music Factory_Gonna Make You Sweat (Everybody Dance Now)_USSM19000533.mp3"
+  },
+  {
+    "id": "carrilio-papas-got-a-brand-new-pigbag",
+    "title": "CARRILIO - Papa's Got A Brand New Pigbag",
+    "artist": "",
+    "src": "audio/CARRILIO - Papa's Got A Brand New Pigbag.mp3"
+  },
+  {
+    "id": "charles-eddie-would-i-lie-to-you",
+    "title": "CHARLES & EDDIE - Would I Lie To You",
+    "artist": "",
+    "src": "audio/CHARLES & EDDIE - Would I Lie To You.mp3"
+  },
+  {
+    "id": "corona-rhythm-of-the-night",
+    "title": "CORONA - Rhythm Of The Night",
+    "artist": "",
+    "src": "audio/CORONA - Rhythm Of The Night.mp3"
+  },
+  {
+    "id": "calvin-harris-alesso-feat-hurtsunder-controlgbarl1301271",
+    "title": "Calvin Harris _ Alesso feat. Hurts_Under Control_GBARL1301271",
+    "artist": "",
+    "src": "audio/Calvin Harris _ Alesso feat. Hurts_Under Control_GBARL1301271.mp3"
+  },
+  {
+    "id": "calvin-harris-feat-john-newmanblamegbarl1400567",
+    "title": "Calvin Harris feat. John Newman_Blame_GBARL1400567",
+    "artist": "",
+    "src": "audio/Calvin Harris feat. John Newman_Blame_GBARL1400567.mp3"
+  },
+  {
+    "id": "calvin-harris-feat-rihannawe-found-lovegbarl1201387",
+    "title": "Calvin Harris feat. Rihanna_We Found Love_GBARL1201387",
+    "artist": "",
+    "src": "audio/Calvin Harris feat. Rihanna_We Found Love_GBARL1201387.mp3"
+  },
+  {
+    "id": "calvin-harris-ft-rihannathis-is-what-you-came-forgbarl1600460",
+    "title": "Calvin Harris ft. Rihanna_This Is What You Came For_GBARL1600460",
+    "artist": "",
+    "src": "audio/Calvin Harris ft. Rihanna_This Is What You Came For_GBARL1600460.mp3"
+  },
+  {
+    "id": "calvin-harrispray-to-god-calvin-harris-vs-mike-pickering-hacienda-remixgbarl1500199",
+    "title": "Calvin Harris_Pray to God (Calvin Harris vs Mike Pickering Hacienda Remix)_GBARL1500199",
+    "artist": "",
+    "src": "audio/Calvin Harris_Pray to God (Calvin Harris vs Mike Pickering Hacienda Remix)_GBARL1500199.mp3"
+  },
+  {
+    "id": "capital-cities-safe-and-sound-discotech-remix",
+    "title": "Capital-Cities-Safe-and-Sound-DiscoTech-Remix",
+    "artist": "",
+    "src": "audio/Capital-Cities-Safe-and-Sound-DiscoTech-Remix.mp3"
+  },
+  {
+    "id": "celine-dionmy-heart-will-go-on-love-theme-from-titanicusar19800021",
+    "title": "Celine Dion_My Heart Will Go On (Love Theme From “Titanic”)_USAR19800021",
+    "artist": "",
+    "src": "audio/Celine Dion_My Heart Will Go On (Love Theme From “Titanic”)_USAR19800021.mp3"
+  },
+  {
+    "id": "chris-brownayousrc11403042",
+    "title": "Chris Brown_Ayo_USRC11403042",
+    "artist": "",
+    "src": "audio/Chris Brown_Ayo_USRC11403042.mp3"
+  },
+  {
+    "id": "christina-aguileragenie-in-a-bottleusrc19900032",
+    "title": "Christina Aguilera_Genie In A Bottle_USRC19900032",
+    "artist": "",
+    "src": "audio/Christina Aguilera_Genie In A Bottle_USRC19900032.mp3"
+  },
+  {
+    "id": "coldplayhymn-for-the-weekendgbaye1500979",
+    "title": "Coldplay_Hymn For The Weekend_GBAYE1500979",
+    "artist": "",
+    "src": "audio/Coldplay_Hymn For The Weekend_GBAYE1500979.mp3"
+  },
+  {
+    "id": "coldplayparadisegbaye1101143",
+    "title": "Coldplay_Paradise_GBAYE1101143",
+    "artist": "",
+    "src": "audio/Coldplay_Paradise_GBAYE1101143.mp3"
+  },
+  {
+    "id": "coldplayviolet-hillgbaye0800269",
+    "title": "Coldplay_Violet Hill_GBAYE0800269",
+    "artist": "",
+    "src": "audio/Coldplay_Violet Hill_GBAYE0800269.mp3"
+  },
+  {
+    "id": "daze-superhero",
+    "title": "DAZE - Superhero",
+    "artist": "",
+    "src": "audio/DAZE - Superhero.mp3"
+  },
+  {
+    "id": "dj-snake-lil-jonturn-down-for-whatussm11308174",
+    "title": "DJ Snake _ Lil Jon_Turn Down for What_USSM11308174",
+    "artist": "",
+    "src": "audio/DJ Snake _ Lil Jon_Turn Down for What_USSM11308174.mp3"
+  },
+  {
+    "id": "dr-albanits-my-life-radio-editded419200001",
+    "title": "DR ALBAN_It_s My Life (Radio Edit)_DED419200001",
+    "artist": "",
+    "src": "audio/DR ALBAN_It_s My Life (Radio Edit)_DED419200001.mp3"
+  },
+  {
+    "id": "dreamhouse-stay-n-trance-12remix",
+    "title": "DREAMHOUSE - Stay (N-Trance 12''Remix)",
+    "artist": "",
+    "src": "audio/DREAMHOUSE - Stay (N-Trance 12''Remix).mp3"
+  },
+  {
+    "id": "daft-punk-feat-pharrell-williams-and-nile-rodgersget-luckyusqx91300809",
+    "title": "Daft Punk feat. Pharrell Williams and Nile Rodgers_Get Lucky_USQX91300809",
+    "artist": "",
+    "src": "audio/Daft Punk feat. Pharrell Williams and Nile Rodgers_Get Lucky_USQX91300809.mp3"
+  },
+  {
+    "id": "david-guettathis-ones-for-you-feat-zara-larssongb28k1500141",
+    "title": "David Guetta_This One_s For You (feat. Zara Larsson)_GB28K1500141",
+    "artist": "",
+    "src": "audio/David Guetta_This One_s For You (feat. Zara Larsson)_GB28K1500141.mp3"
+  },
+  {
+    "id": "david-vendetta-break-4-love-vs-keith-thompson",
+    "title": "David Vendetta Break 4 Love (Vs Keith Thompson)",
+    "artist": "",
+    "src": "audio/David Vendetta Break 4 Love (Vs Keith Thompson).mp3"
+  },
+  {
+    "id": "david-guettadangerous-feat-sam-martingb28k1400036",
+    "title": "David guetta_Dangerous (feat. Sam Martin)_GB28K1400036",
+    "artist": "",
+    "src": "audio/David guetta_Dangerous (feat. Sam Martin)_GB28K1400036.mp3"
+  },
+  {
+    "id": "dillon-francis-dj-snakeget-lowussm11403232",
+    "title": "Dillon Francis _ DJ Snake_Get Low_USSM11403232",
+    "artist": "",
+    "src": "audio/Dillon Francis _ DJ Snake_Get Low_USSM11403232.mp3"
+  },
+  {
+    "id": "dr-alban-its-my-life",
+    "title": "Dr alban-its my life",
+    "artist": "",
+    "src": "audio/Dr alban-its my life.mp3"
+  },
+  {
+    "id": "eric-clapton-wonderful-tonight",
+    "title": "ERIC CLAPTON - Wonderful Tonight",
+    "artist": "",
+    "src": "audio/ERIC CLAPTON - Wonderful Tonight.MP3"
+  },
+  {
+    "id": "europa-the-final-countdown",
+    "title": "EUROPA - The final countdown",
+    "artist": "",
+    "src": "audio/EUROPA - The final countdown.MP3"
+  },
+  {
+    "id": "elton-john-sacrifice",
+    "title": "Elton John - Sacrifice",
+    "artist": "",
+    "src": "audio/Elton John - Sacrifice.mp3"
+  },
+  {
+    "id": "enrique-iglesias-escape",
+    "title": "Enrique Iglesias - Escape",
+    "artist": "",
+    "src": "audio/Enrique Iglesias - Escape.mp3"
+  },
+  {
+    "id": "enrique-iglesias-be-with-you",
+    "title": "Enrique Iglesias -Be With You",
+    "artist": "",
+    "src": "audio/Enrique Iglesias -Be With You.mp3"
+  },
+  {
+    "id": "era-istrefibonbonusus11600156",
+    "title": "Era Istrefi_Bonbon_USUS11600156",
+    "artist": "",
+    "src": "audio/Era Istrefi_Bonbon_USUS11600156.mp3"
+  },
+  {
+    "id": "exposeseasons-changeusar18900112",
+    "title": "Expose_Seasons Change_USAR18900112",
+    "artist": "",
+    "src": "audio/Expose_Seasons Change_USAR18900112.mp3"
+  },
+  {
+    "id": "foreigner-waiting-for-a-girl-like-you",
+    "title": "FOREIGNER - Waiting For A Girl Like You",
+    "artist": "",
+    "src": "audio/FOREIGNER - Waiting For A Girl Like You.MP3"
+  },
+  {
+    "id": "fine-young-cannibalsshe-drives-me-crazygbamy8800001",
+    "title": "Fine Young Cannibals_She Drives Me Crazy_GBAMY8800001",
+    "artist": "",
+    "src": "audio/Fine Young Cannibals_She Drives Me Crazy_GBAMY8800001.mp3"
+  },
+  {
+    "id": "freddy-mercury-living-on-my-own",
+    "title": "Freddy Mercury - Living On My Own",
+    "artist": "",
+    "src": "audio/Freddy Mercury - Living On My Own.mp3"
+  },
+  {
+    "id": "g-eazy-ft-bebe-rexhame-myself-iusrc11502210",
+    "title": "G-Eazy ft. Bebe Rexha_Me_ Myself _ I_USRC11502210",
+    "artist": "",
+    "src": "audio/G-Eazy ft. Bebe Rexha_Me_ Myself _ I_USRC11502210.mp3"
+  },
+  {
+    "id": "george-michael-careless-whisper",
+    "title": "GEORGE MICHAEL - Careless Whisper",
+    "artist": "",
+    "src": "audio/GEORGE MICHAEL - Careless Whisper.MP3"
+  },
+  {
+    "id": "george-michael-freedom-90",
+    "title": "GEORGE MICHAEL - Freedom! '90",
+    "artist": "",
+    "src": "audio/GEORGE MICHAEL - Freedom! '90.mp3"
+  },
+  {
+    "id": "gupt-gupt-1",
+    "title": "GUPT - Gupt (1)",
+    "artist": "",
+    "src": "audio/GUPT - Gupt (1).mp3"
+  },
+  {
+    "id": "george-michael-father-figure",
+    "title": "George Michael - Father Figure",
+    "artist": "",
+    "src": "audio/George Michael - Father Figure.mp3"
+  },
+  {
+    "id": "how-deep-is-your-love",
+    "title": "HOW DEEP IS YOUR LOVE",
+    "artist": "",
+    "src": "audio/HOW DEEP IS YOUR LOVE.mp3"
+  },
+  {
+    "id": "haddaway-what-is-love-7-mix",
+    "title": "Haddaway - What Is Love (7'' Mix)",
+    "artist": "",
+    "src": "audio/Haddaway - What Is Love (7'' Mix).mp3"
+  },
+  {
+    "id": "hold-on-im-going-home",
+    "title": "Hold On I'm Going Home",
+    "artist": "",
+    "src": "audio/Hold On I'm Going Home.mp3"
+  },
+  {
+    "id": "i-wanna-love-you",
+    "title": "I Wanna Love You",
+    "artist": "",
+    "src": "audio/I Wanna Love You.mp3"
+  },
+  {
+    "id": "jennifer-lopez-waiting-for-tonight",
+    "title": "JENNIFER LOPEZ - Waiting For Tonight",
+    "artist": "",
+    "src": "audio/JENNIFER LOPEZ - Waiting For Tonight.mp3"
+  },
+  {
+    "id": "jennifer-lopez-feat-pitbull-on-the-floor-radio-edit",
+    "title": "JENNIFER LOPEZ feat. PITBULL - On The Floor (Radio Edit)",
+    "artist": "",
+    "src": "audio/JENNIFER LOPEZ feat. PITBULL - On The Floor (Radio Edit).mp3"
+  },
+  {
+    "id": "jennifer-paige-crush",
+    "title": "JENNIFER PAIGE - Crush",
+    "artist": "",
+    "src": "audio/JENNIFER PAIGE - Crush.mp3"
+  },
+  {
+    "id": "jaguar-muzical-doctorz-sukhe-feat-bohemia",
+    "title": "Jaguar - Muzical Doctorz Sukhe Feat Bohemia",
+    "artist": "",
+    "src": "audio/Jaguar - Muzical Doctorz Sukhe Feat Bohemia.mp3"
+  },
+  {
+    "id": "jay-sean-ft-sean-paulmake-my-love-goaubm01500588",
+    "title": "Jay Sean ft Sean Paul_Make My Love Go_AUBM01500588",
+    "artist": "",
+    "src": "audio/Jay Sean ft Sean Paul_Make My Love Go_AUBM01500588.mp3"
+  },
+  {
+    "id": "jimmy-cliffi-can-see-clearly-nowussm19803153",
+    "title": "Jimmy Cliff_I Can See Clearly Now_USSM19803153",
+    "artist": "",
+    "src": "audio/Jimmy Cliff_I Can See Clearly Now_USSM19803153.mp3"
+  },
+  {
+    "id": "john-mayerthe-heart-of-lifeussm10603629",
+    "title": "John Mayer_The Heart Of Life_USSM10603629",
+    "artist": "",
+    "src": "audio/John Mayer_The Heart Of Life_USSM10603629.mp3"
+  },
+  {
+    "id": "justin-timberlakecant-stop-the-feelingusrc11600876",
+    "title": "Justin Timberlake_Can_t Stop The Feeling!_USRC11600876",
+    "artist": "",
+    "src": "audio/Justin Timberlake_Can_t Stop The Feeling!_USRC11600876.mp3"
+  },
+  {
+    "id": "kenny-g-haavan-mix",
+    "title": "KENNY G - Haavan Mix",
+    "artist": "",
+    "src": "audio/KENNY G - Haavan Mix.mp3"
+  },
+  {
+    "id": "kenny-g-havana-slow",
+    "title": "KENNY G - Havana (Slow)",
+    "artist": "",
+    "src": "audio/KENNY G - Havana (Slow).MP3"
+  },
+  {
+    "id": "kenny-ghavanausar10000331",
+    "title": "Kenny G_Havana_USAR10000331",
+    "artist": "",
+    "src": "audio/Kenny G_Havana_USAR10000331.mp3"
+  },
+  {
+    "id": "kevin-little-turn-me-on",
+    "title": "Kevin Little- Turn me on",
+    "artist": "",
+    "src": "audio/Kevin Little- Turn me on.mp3"
+  },
+  {
+    "id": "killer-papa-was-a-rollin-stone",
+    "title": "Killer - Papa Was A Rollin' Stone",
+    "artist": "",
+    "src": "audio/Killer - Papa Was A Rollin' Stone.mp3"
+  },
+  {
+    "id": "king-of-disco",
+    "title": "King of disco",
+    "artist": "",
+    "src": "audio/King of disco.mp3"
+  },
+  {
+    "id": "laura-branigan-self-control",
+    "title": "LAURA BRANIGAN - Self Control",
+    "artist": "",
+    "src": "audio/LAURA BRANIGAN - Self Control.mp3"
+  },
+  {
+    "id": "lionel-richie-hello",
+    "title": "LIONEL RICHIE - Hello",
+    "artist": "",
+    "src": "audio/LIONEL RICHIE - Hello.MP3"
+  },
+  {
+    "id": "los-del-rio-macarena-bayside-boys-mix",
+    "title": "LOS DEL RIO - Macarena (Bayside Boys Mix)",
+    "artist": "",
+    "src": "audio/LOS DEL RIO - Macarena (Bayside Boys Mix).mp3"
+  },
+  {
+    "id": "lucky-lucky-lips-remix",
+    "title": "LUCKY - Lucky Lips (Remix)",
+    "artist": "",
+    "src": "audio/LUCKY - Lucky Lips (Remix).mp3"
+  },
+  {
+    "id": "la-isla-bonita-livealizeehd-1080p",
+    "title": "La Isla Bonita (Live)AlizeeHD 1080p",
+    "artist": "",
+    "src": "audio/La Isla Bonita (Live)AlizeeHD 1080p.mp3"
+  },
+  {
+    "id": "linkin-parkiridescentuswb11100256",
+    "title": "Linkin Park_Iridescent_USWB11100256",
+    "artist": "",
+    "src": "audio/Linkin Park_Iridescent_USWB11100256.mp3"
+  },
+  {
+    "id": "madonna-la-isla-bonita",
+    "title": "MADONNA - La Isla Bonita",
+    "artist": "",
+    "src": "audio/MADONNA - La Isla Bonita.mp3"
+  },
+  {
+    "id": "madonna-like-a-prayer",
+    "title": "MADONNA - Like A Prayer",
+    "artist": "",
+    "src": "audio/MADONNA - Like A Prayer.mp3"
+  },
+  {
+    "id": "mariah-carey-dreamlover",
+    "title": "MARIAH CAREY - Dreamlover",
+    "artist": "",
+    "src": "audio/MARIAH CAREY - Dreamlover.mp3"
+  },
+  {
+    "id": "mariah-carey-make-it-happen",
+    "title": "MARIAH CAREY - Make It Happen",
+    "artist": "",
+    "src": "audio/MARIAH CAREY - Make It Happen.mp3"
+  },
+  {
+    "id": "miguel-adorn",
+    "title": "MIGUEL - Adorn",
+    "artist": "",
+    "src": "audio/MIGUEL - Adorn.mp3"
+  },
+  {
+    "id": "mltr-someday",
+    "title": "MLTR - Someday",
+    "artist": "",
+    "src": "audio/MLTR - Someday.mp3"
+  },
+  {
+    "id": "more-than-a-woman",
+    "title": "MORE THAN A WOMAN",
+    "artist": "",
+    "src": "audio/MORE THAN A WOMAN.mp3"
+  },
+  {
+    "id": "mr-vain-culture-beat",
+    "title": "MR. VAIN - Culture Beat",
+    "artist": "",
+    "src": "audio/MR. VAIN - Culture Beat.mp3"
+  },
+  {
+    "id": "madonna-papa-dont-preach",
+    "title": "Madonna - Papa Don't Preach",
+    "artist": "",
+    "src": "audio/Madonna - Papa Don't Preach.mp3"
+  },
+  {
+    "id": "madonnamaterial-girluswb19903822",
+    "title": "Madonna_Material Girl_USWB19903822",
+    "artist": "",
+    "src": "audio/Madonna_Material Girl_USWB19903822.mp3"
+  },
+  {
+    "id": "major-lazer-dj-snake-lean-on-feat-m-official-music-video",
+    "title": "Major Lazer & DJ Snake - Lean On (feat. MØ) (Official Music Video)",
+    "artist": "",
+    "src": "audio/Major Lazer & DJ Snake - Lean On (feat. MØ) (Official Music Video).mp3"
+  },
+  {
+    "id": "majorlazerlightitupqmuy41500182",
+    "title": "MajorLazer_LightItUp_QMUY41500182",
+    "artist": "",
+    "src": "audio/MajorLazer_LightItUp_QMUY41500182.mp3"
+  },
+  {
+    "id": "mandy-moore-candy",
+    "title": "Mandy Moore - Candy",
+    "artist": "",
+    "src": "audio/Mandy Moore - Candy.mp3"
+  },
+  {
+    "id": "mandy-moorecandyussm19901378",
+    "title": "Mandy Moore_Candy_USSM19901378",
+    "artist": "",
+    "src": "audio/Mandy Moore_Candy_USSM19901378.mp3"
+  },
+  {
+    "id": "meghan-trainorme-tooussm11601177",
+    "title": "Meghan Trainor_Me Too_USSM11601177",
+    "artist": "",
+    "src": "audio/Meghan Trainor_Me Too_USSM11601177.mp3"
+  },
+  {
+    "id": "michael-jacksonbeat-itussm19902990",
+    "title": "Michael Jackson_Beat It_USSM19902990",
+    "artist": "",
+    "src": "audio/Michael Jackson_Beat It_USSM19902990.mp3"
+  },
+  {
+    "id": "michael-jacksonbillie-jeanussm19902991",
+    "title": "Michael Jackson_Billie Jean_USSM19902991",
+    "artist": "",
+    "src": "audio/Michael Jackson_Billie Jean_USSM19902991.mp3"
+  },
+  {
+    "id": "michael-jacksonblood-on-the-dance-floorussm19700290",
+    "title": "Michael Jackson_Blood On The Dance Floor_USSM19700290",
+    "artist": "",
+    "src": "audio/Michael Jackson_Blood On The Dance Floor_USSM19700290.mp3"
+  },
+  {
+    "id": "michael-jacksonhuman-natureussm19902992",
+    "title": "Michael Jackson_Human Nature_USSM19902992",
+    "artist": "",
+    "src": "audio/Michael Jackson_Human Nature_USSM19902992.mp3"
+  },
+  {
+    "id": "michael-jacksonman-in-the-mirrorussm10313533",
+    "title": "Michael Jackson_Man In The Mirror_USSM10313533",
+    "artist": "",
+    "src": "audio/Michael Jackson_Man In The Mirror_USSM10313533.mp3"
+  },
+  {
+    "id": "michael-jacksonthe-way-you-make-me-feelussm18700005",
+    "title": "Michael Jackson_The Way You Make Me Feel_USSM18700005",
+    "artist": "",
+    "src": "audio/Michael Jackson_The Way You Make Me Feel_USSM18700005.mp3"
+  },
+  {
+    "id": "michael-jacksonwanna-be-startin-somethinussm19902986",
+    "title": "Michael Jackson_Wanna Be Startin_ Somethin__USSM19902986",
+    "artist": "",
+    "src": "audio/Michael Jackson_Wanna Be Startin_ Somethin__USSM19902986.mp3"
+  },
+  {
+    "id": "michael-learns-to-rockpaint-my-lovedkaba0108413",
+    "title": "Michael learns to rock_Paint My Love_DKABA0108413",
+    "artist": "",
+    "src": "audio/Michael learns to rock_Paint My Love_DKABA0108413.mp3"
+  },
+  {
+    "id": "mike-posner-i-took-a-pill-in-ibiza-seeb-remix-explicit",
+    "title": "Mike Posner - I Took A Pill In Ibiza (Seeb Remix) (Explicit)",
+    "artist": "",
+    "src": "audio/Mike Posner - I Took A Pill In Ibiza (Seeb Remix) (Explicit).mp3"
+  },
+  {
+    "id": "modern-talking-brother-louie",
+    "title": "Modern Talking - Brother Louie",
+    "artist": "",
+    "src": "audio/Modern Talking - Brother Louie.mp3"
+  },
+  {
+    "id": "modern-talking-cheri-cheri-lady",
+    "title": "Modern Talking - Cheri Cheri Lady",
+    "artist": "",
+    "src": "audio/Modern Talking - Cheri Cheri Lady.mp3"
+  },
+  {
+    "id": "modern-talking-youre-my-heart-youre-my-soul",
+    "title": "Modern Talking - You're My Heart, You're My Soul",
+    "artist": "",
+    "src": "audio/Modern Talking - You're My Heart, You're My Soul.mp3"
+  },
+  {
+    "id": "mr-probzwavesnlb8r1400002",
+    "title": "Mr. Probz_Waves_NLB8R1400002",
+    "artist": "",
+    "src": "audio/Mr. Probz_Waves_NLB8R1400002.mp3"
+  },
+  {
+    "id": "n-trance-disco",
+    "title": "N-TRANCE - D.I.S.C.O",
+    "artist": "",
+    "src": "audio/N-TRANCE - D.I.S.C.O.mp3"
+  },
+  {
+    "id": "n-trance-stayin-alive",
+    "title": "N-TRANCE - Stayin' Alive",
+    "artist": "",
+    "src": "audio/N-TRANCE - Stayin' Alive.mp3"
+  },
+  {
+    "id": "n-trance-feat-rod-stewart-do-you-think-i-am-sexy",
+    "title": "N-TRANCE feat. ROD STEWART - Do You Think I Am Sexy",
+    "artist": "",
+    "src": "audio/N-TRANCE feat. ROD STEWART - Do You Think I Am Sexy.mp3"
+  },
+  {
+    "id": "natalia-imbruglia-torn",
+    "title": "NATALIA IMBRUGLIA - Torn",
+    "artist": "",
+    "src": "audio/NATALIA IMBRUGLIA - Torn.mp3"
+  },
+  {
+    "id": "night-crawlers-push-the-feeling-on",
+    "title": "NIGHT CRAWLERS - Push The Feeling On",
+    "artist": "",
+    "src": "audio/NIGHT CRAWLERS - Push The Feeling On.mp3"
+  },
+  {
+    "id": "never-gonna-give-you-up",
+    "title": "Never Gonna Give You Up",
+    "artist": "",
+    "src": "audio/Never Gonna Give You Up.mp3"
+  },
+  {
+    "id": "nicole-scherzinger-right-there-ft-50-cent",
+    "title": "Nicole Scherzinger - Right There ft. 50 Cent",
+    "artist": "",
+    "src": "audio/Nicole Scherzinger - Right There ft. 50 Cent.mp3"
+  },
+  {
+    "id": "ozzy-osbourneno-more-tearsussm19100025",
+    "title": "Ozzy Osbourne_No More Tears_USSM19100025",
+    "artist": "",
+    "src": "audio/Ozzy Osbourne_No More Tears_USSM19100025.mp3"
+  },
+  {
+    "id": "patrick-swayze-shes-like-the-wind",
+    "title": "PATRICK SWAYZE - She's Like The Wind",
+    "artist": "",
+    "src": "audio/PATRICK SWAYZE - She's Like The Wind.mp3"
+  },
+  {
+    "id": "pet-shop-boys-domino-dancing",
+    "title": "PET SHOP BOYS - Domino Dancing",
+    "artist": "",
+    "src": "audio/PET SHOP BOYS - Domino Dancing.mp3"
+  },
+  {
+    "id": "police-english-men-in-newyork",
+    "title": "POLICE - English Men In Newyork",
+    "artist": "",
+    "src": "audio/POLICE - English Men In Newyork.mp3"
+  },
+  {
+    "id": "part-timer-lover",
+    "title": "Part Timer Lover",
+    "artist": "",
+    "src": "audio/Part Timer Lover.mp3"
+  },
+  {
+    "id": "pharrell-williamshappy-from-despicable-me-2-usq4e1300686",
+    "title": "Pharrell Williams_Happy (From “Despicable Me 2 ”)_USQ4E1300686",
+    "artist": "",
+    "src": "audio/Pharrell Williams_Happy (From “Despicable Me 2 ”)_USQ4E1300686.mp3"
+  },
+  {
+    "id": "pink-floydshine-on-you-crazy-diamond-liveussm10020473",
+    "title": "Pink Floyd_Shine On You Crazy Diamond (Live)_USSM10020473",
+    "artist": "",
+    "src": "audio/Pink Floyd_Shine On You Crazy Diamond (Live)_USSM10020473.mp3"
+  },
+  {
+    "id": "pitbull-ne-yocirkutdr-lukeliftedtime-of-our-livesusrc11402761",
+    "title": "Pitbull _ Ne-Yo_Cirkut_Dr. Luke_Lifted_Time of Our Lives_USRC11402761",
+    "artist": "",
+    "src": "audio/Pitbull _ Ne-Yo_Cirkut_Dr. Luke_Lifted_Time of Our Lives_USRC11402761.mp3"
+  },
+  {
+    "id": "pitbull-feat-chris-browninternational-loveusjay1100015",
+    "title": "Pitbull feat. Chris Brown_International Love_USJAY1100015",
+    "artist": "",
+    "src": "audio/Pitbull feat. Chris Brown_International Love_USJAY1100015.mp3"
+  },
+  {
+    "id": "pitbull-feat-shakira-dj-buddha-marc-kinchen-sidney-samsoget-it-startedusrc11200627",
+    "title": "Pitbull feat. Shakira_ DJ Buddha_ Marc Kinchen_ Sidney Samso_Get It Started_USRC11200627",
+    "artist": "",
+    "src": "audio/Pitbull feat. Shakira_ DJ Buddha_ Marc Kinchen_ Sidney Samso_Get It Started_USRC11200627.mp3"
+  },
+  {
+    "id": "pitbull-ft-enrique-iglesiasmessin-arounduswb11600368",
+    "title": "Pitbull ft. Enrique Iglesias_Messin_ Around_USWB11600368",
+    "artist": "",
+    "src": "audio/Pitbull ft. Enrique Iglesias_Messin_ Around_USWB11600368.mp3"
+  },
+  {
+    "id": "pitbullcelebrate-from-the-original-motion-picture-penguins-of-madagascarusrc11402532",
+    "title": "Pitbull_Celebrate (From The Original Motion Picture “Penguins Of Madagascar”)_Usrc11402532",
+    "artist": "",
+    "src": "audio/Pitbull_Celebrate (From The Original Motion Picture “Penguins Of Madagascar”)_Usrc11402532.mp3"
+  },
+  {
+    "id": "pretendersdont-get-me-wronggbaht8603594",
+    "title": "Pretenders_Don_t Get Me Wrong_GBAHT8603594",
+    "artist": "",
+    "src": "audio/Pretenders_Don_t Get Me Wrong_GBAHT8603594.mp3"
+  },
+  {
+    "id": "reighteous-brothers-unchained-melody",
+    "title": "REIGHTEOUS BROTHERS - Unchained Melody",
+    "artist": "",
+    "src": "audio/REIGHTEOUS BROTHERS - Unchained Melody.MP3"
+  },
+  {
+    "id": "richard-mark-right-here-waiting",
+    "title": "RICHARD MARK - Right Here Waiting",
+    "artist": "",
+    "src": "audio/RICHARD MARK - Right Here Waiting.MP3"
+  },
+  {
+    "id": "robbie-williams-feel",
+    "title": "ROBBIE WILLIAMS - Feel",
+    "artist": "",
+    "src": "audio/ROBBIE WILLIAMS - Feel.mp3"
+  },
+  {
+    "id": "roxette-it-must-have-been-love",
+    "title": "ROXETTE - It Must Have Been Love",
+    "artist": "",
+    "src": "audio/ROXETTE - It Must Have Been Love.MP3"
+  },
+  {
+    "id": "run-dmc-vs-jason-nevinss-its-like-that",
+    "title": "RUN DMC Vs JASON NEVINSS - It's Like That",
+    "artist": "",
+    "src": "audio/RUN DMC Vs JASON NEVINSS - It's Like That.mp3"
+  },
+  {
+    "id": "ricky-martinmariaussm19503966",
+    "title": "Ricky Martin_Maria_USSM19503966",
+    "artist": "",
+    "src": "audio/Ricky Martin_Maria_USSM19503966.mp3"
+  },
+  {
+    "id": "rihanna-dont-stop-the-music",
+    "title": "Rihanna - Don't Stop The Music",
+    "artist": "",
+    "src": "audio/Rihanna - Don't Stop The Music.mp3"
+  },
+  {
+    "id": "rod-stewartlethal-dose-of-loveuswb10807208",
+    "title": "Rod stewart_Lethal Dose Of Love_USWB10807208",
+    "artist": "",
+    "src": "audio/Rod stewart_Lethal Dose Of Love_USWB10807208.mp3"
+  },
+  {
+    "id": "route-94-my-love-official-video-ft-jess-glynne",
+    "title": "Route 94 - My Love (Official Video) ft. Jess Glynne",
+    "artist": "",
+    "src": "audio/Route 94 - My Love (Official Video) ft. Jess Glynne.mp3"
+  },
+  {
+    "id": "sandra-in-the-heat-of-the-night",
+    "title": "SANDRA - In the Heat of the Night",
+    "artist": "",
+    "src": "audio/SANDRA - In the Heat of the Night.mp3"
+  },
+  {
+    "id": "scatman-john-scatman",
+    "title": "SCATMAN JOHN - Scatman",
+    "artist": "",
+    "src": "audio/SCATMAN JOHN - Scatman.mp3"
+  },
+  {
+    "id": "smile-butterfly",
+    "title": "SMILE - Butterfly",
+    "artist": "",
+    "src": "audio/SMILE - Butterfly.mp3"
+  },
+  {
+    "id": "stevie-b-because-i-love-you",
+    "title": "STEVIE B - Because I Love You",
+    "artist": "",
+    "src": "audio/STEVIE B - Because I Love You.MP3"
+  },
+  {
+    "id": "stevie-wonder-i-just-called-to-say-i-love-you",
+    "title": "STEVIE WONDER - I Just Called To Say I Love You",
+    "artist": "",
+    "src": "audio/STEVIE WONDER - I Just Called To Say I Love You.MP3"
+  },
+  {
+    "id": "sting-if-i-ever-lose-my-faith-in-you-vmuzikenet",
+    "title": "STING - If I Ever Lose My Faith In You (vmuzike.net)",
+    "artist": "",
+    "src": "audio/STING - If I Ever Lose My Faith In You (vmuzike.net).mp3"
+  },
+  {
+    "id": "santana-feat-the-product-gbmaria-mariausar19900035",
+    "title": "Santana feat. The Product G_B_Maria Maria_USAR19900035",
+    "artist": "",
+    "src": "audio/Santana feat. The Product G_B_Maria Maria_USAR19900035.mp3"
+  },
+  {
+    "id": "spice-girls-holler",
+    "title": "Spice Girls - Holler",
+    "artist": "",
+    "src": "audio/Spice Girls - Holler.mp3"
+  },
+  {
+    "id": "spice-girls-who-do-you-think-you-are",
+    "title": "Spice Girls - Who Do You Think You Are",
+    "artist": "",
+    "src": "audio/Spice Girls - Who Do You Think You Are.mp3"
+  },
+  {
+    "id": "sun-is-up",
+    "title": "Sun is up",
+    "artist": "",
+    "src": "audio/Sun is up.mp3"
+  },
+  {
+    "id": "tears-for-fears-break-it-down-again",
+    "title": "TEARS FOR FEARS - Break It Down Again",
+    "artist": "",
+    "src": "audio/TEARS FOR FEARS - Break It Down Again.mp3"
+  },
+  {
+    "id": "tears-for-fears-everybody-wants-to-rule-the-world",
+    "title": "TEARS FOR FEARS - Everybody Wants To Rule The World",
+    "artist": "",
+    "src": "audio/TEARS FOR FEARS - Everybody Wants To Rule The World.mp3"
+  },
+  {
+    "id": "the-cars-drive",
+    "title": "THE CARS - Drive",
+    "artist": "",
+    "src": "audio/THE CARS - Drive.MP3"
+  },
+  {
+    "id": "titans-all-stars-my-heart-will-go-on-titanic-dance",
+    "title": "TITANS ALL STARS - My Heart Will Go On (Titanic Dance)",
+    "artist": "",
+    "src": "audio/TITANS ALL STARS - My Heart Will Go On (Titanic Dance).mp3"
+  },
+  {
+    "id": "taylor-swift-style",
+    "title": "Taylor Swift - Style",
+    "artist": "",
+    "src": "audio/Taylor Swift - Style.mp3"
+  },
+  {
+    "id": "taylor-swift-wildest-dreams",
+    "title": "Taylor Swift - Wildest Dreams",
+    "artist": "",
+    "src": "audio/Taylor Swift - Wildest Dreams.mp3"
+  },
+  {
+    "id": "the-pussycat-dolls-beep-ft-william",
+    "title": "The Pussycat Dolls - Beep ft. will.i.am",
+    "artist": "",
+    "src": "audio/The Pussycat Dolls - Beep ft. will.i.am.mp3"
+  },
+  {
+    "id": "the-wraith-1986-hold-on-blue-eyes-la-marca",
+    "title": "The Wraith (1986) - Hold On Blue Eyes La Marca",
+    "artist": "",
+    "src": "audio/The Wraith (1986) - Hold On Blue Eyes La Marca.mp3"
+  },
+  {
+    "id": "various-artist-we-are-the-world",
+    "title": "VARIOUS ARTIST - We Are The World",
+    "artist": "",
+    "src": "audio/VARIOUS ARTIST - We Are The World.mp3"
+  },
+  {
+    "id": "whitney-houston-im-every-woman",
+    "title": "WHITNEY HOUSTON - I'm Every Woman",
+    "artist": "",
+    "src": "audio/WHITNEY HOUSTON - I'm Every Woman.mp3"
+  },
+  {
+    "id": "wonderland-heaven-is-a-place-on-earth-revival-mix",
+    "title": "WONDERLAND - Heaven Is A Place On Earth (Revival Mix)",
+    "artist": "",
+    "src": "audio/WONDERLAND - Heaven Is A Place On Earth (Revival Mix).mp3"
+  },
+  {
+    "id": "a-ha-take-on-me-official-video",
+    "title": "a-ha - Take On Me (Official Video)",
+    "artist": "",
+    "src": "audio/a-ha - Take On Me (Official Video).mp3"
+  },
+  {
+    "id": "roxettethe-lookseame8878010",
+    "title": "roxette_The Look_SEAME8878010",
+    "artist": "",
+    "src": "audio/roxette_The Look_SEAME8878010.mp3"
   }
 ]

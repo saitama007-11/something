@@ -22,7 +22,8 @@ function slug(value) {
 function buildTrack(file) {
   const name = path.basename(file, path.extname(file));
   const id = slug(name) || `track-${Date.now()}`;
-  const filePath = `audio/${file}`;
+  // Encode the filename so it works reliably in browsers (spaces/special chars)
+  const filePath = `audio/${encodeURIComponent(file)}`;
 
   const track = {
     id,
@@ -42,7 +43,7 @@ function buildTrack(file) {
       fs.existsSync(path.join(COVER_DIR, c))
     );
     if (coverFile) {
-      track.cover = `audio/covers/${coverFile}`;
+      track.cover = `audio/covers/${encodeURIComponent(coverFile)}`;
     }
   }
 

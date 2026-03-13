@@ -1,0 +1,258 @@
+/* Simple responsive layout for a music website */
+:root {
+  --bg: #0b0f1a;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel-strong: rgba(255, 255, 255, 0.12);
+  --text: #f5f7ff;
+  --muted: rgba(245, 247, 255, 0.6);
+  --primary: #64d2ff;
+  --accent: #ff5e92;
+  --radius: 16px;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+  --max: 980px;
+  --gap: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #213863 0%, #070911 80%);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: min(95vw, var(--max));
+  margin: 0 auto;
+  padding: 0 var(--gap);
+}
+
+.site-header {
+  padding: 40px 0 32px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  letter-spacing: -0.03em;
+}
+
+.tagline {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.player-section,
+.playlist-section,
+.about-section {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+
+.player {
+  display: grid;
+  gap: 14px;
+}
+
+.cover {
+  width: 100%;
+  min-height: 220px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: radial-gradient(circle, rgba(100, 210, 255, 0.15), rgba(0, 0, 0, 0.2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.player-body {
+  display: grid;
+  gap: 14px;
+}
+
+.track-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.playlist-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.search {
+  flex: 1 1 200px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.playlist-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+}
+
+.playlist-select select {
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+}
+
+.track-meta .title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.track-meta .favorite {
+  color: var(--accent);
+  font-size: 1.1em;
+}
+
+.control.active {
+  background: rgba(100, 210, 255, 0.17);
+  border-color: var(--primary);
+}
+
+.track-info {
+  display: grid;
+  gap: 4px;
+}
+
+.track-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.track-artist {
+  color: var(--muted);
+}
+
+.player-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.control {
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+.control:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.11);
+}
+
+.control:active {
+  transform: translateY(1px);
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.playlist li {
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.playlist li:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translateY(-1px);
+}
+
+.playlist li.active {
+  border-color: var(--primary);
+  box-shadow: 0 10px 18px rgba(20, 130, 220, 0.25);
+}
+
+.track-meta {
+  display: grid;
+  gap: 2px;
+}
+
+.track-meta .title {
+  font-weight: 600;
+}
+
+.track-meta .artist {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.hint {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.site-footer {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.95rem;
+  color: rgba(245, 247, 255, 0.7);
+}
+
+@media (min-width: 720px) {
+  .player {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .player-controls {
+    justify-content: flex-end;
+  }
+}

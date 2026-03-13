@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple music website with playlist and audio player." />
+    <title>Music Station</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Music Station</h1>
+        <p class="tagline">Discover, play, and share your favorite tracks.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="player-section" aria-label="Music player">
+        <h2>Now Playing</h2>
+        <div class="player">
+          <div class="cover">
+            <img
+              id="coverArt"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect fill='%23213563' width='400' height='400'/%3E%3Ctext x='50%25' y='50%25' fill='%23ffffff99' font-size='38' font-family='ui-sans-serif,system-ui,sans-serif' text-anchor='middle' dominant-baseline='middle'%3EMusic%3C/text%3E%3C/svg%3E"
+              alt="Album cover"
+            />
+          </div>
+
+          <div class="player-body">
+            <div class="track-info">
+              <div class="track-title" id="trackTitle">Select a track</div>
+              <div class="track-artist" id="trackArtist">–</div>
+            </div>
+
+            <div class="player-controls">
+              <button id="shuffleBtn" class="control" aria-label="Shuffle">🔀</button>
+              <button id="prevBtn" class="control" aria-label="Previous track">⏮</button>
+              <button id="playPauseBtn" class="control" aria-label="Play/Pause">▶️</button>
+              <button id="nextBtn" class="control" aria-label="Next track">⏭</button>
+              <button id="loopBtn" class="control" aria-label="Loop">🔁</button>
+            </div>
+
+            <audio id="audioPlayer" controls preload="none">
+              <source id="audioSource" src="" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+
+            <div class="track-actions">
+              <button id="favoriteBtn" class="control" aria-label="Toggle favorite">⭐</button>
+              <span class="hint">Favorited tracks show a star in the playlist.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="playlist-section" aria-label="Playlist">
+        <h2>Playlist</h2>
+        <div class="playlist-toolbar">
+          <input
+            id="searchInput"
+            class="search"
+            type="search"
+            placeholder="Search tracks…"
+            aria-label="Search tracks"
+          />
+          <label class="playlist-select">
+            Playlist:
+            <select id="playlistSelect">
+              <option value="all">All tracks</option>
+              <option value="favorites">Favorites</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint">Click a track to start playing.</p>
+        <ul class="playlist" id="playlist"></ul>
+      </section>
+
+      <section class="about-section">
+        <h2>About</h2>
+        <p>
+          This is a simple, responsive music website template. To use it, add your
+          own audio files to the <code>audio/</code> directory and then run
+          <code>node generate-tracks.js</code> to generate <code>tracks.json</code>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Made with ❤️ for music lovers.</p>
+        <p>
+          Tip: Drag and drop an MP3 onto the player to load it quickly (supported in
+          modern browsers).
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

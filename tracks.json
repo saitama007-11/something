@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Sample Track 1",
+    "artist": "Artist Name",
+    "src": "audio/sample-1.mp3"
+  },
+  {
+    "id": "sample-2",
+    "title": "Sample Track 2",
+    "artist": "Artist Name",
+    "src": "audio/sample-2.mp3"
+  }
+]
